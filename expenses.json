@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Biryani",
+        "amount": 150.0,
+        "category": "Food"
+    },
+    {
+        "title": "Metro Ticket",
+        "amount": 75.0,
+        "category": "Travel"
+    },
+    {
+        "title": "Job Fair",
+        "amount": 300.0,
+        "category": "Career"
+    },
+    {
+        "title": "Dosa",
+        "amount": 80.0,
+        "category": "Food"
+    }
+]
